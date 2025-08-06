@@ -1,0 +1,66 @@
+public class PetMachine {
+
+private boolean clean;
+
+private int water;
+
+private int shampoo;
+
+private Pet pet;
+
+public void takeAShower(){
+    if (tis.pet == null){
+        System.out.println("Coloque o pet na maquina para iniciar o banho.");
+        return;     
+    }
+
+    pet.setClean(true);
+    System.out.println("O pet " + pet.getName() + " tomou banho e agora está limpo.");
+} 
+    public void addwater(){
+    if (water == 30) {
+        System.out.println("A capacidade de agua está cheia.");
+        return;
+    }
+
+
+    water += 2;
+}
+public void addShampoo(){
+    if (shampoo == 10) {
+        System.out.println("A capacidade de shampoo está cheia.");
+        return;
+    }
+    shampoo += 2;
+}
+
+    public boolean hasPet() {
+        return pet != null;
+    }   
+
+    public void setPet(pet pet) {
+        if (this.pet != null){
+            System.out.println("O pet " + this.pet.getName() + " Está na máquina nesse momento.");
+            return;
+        }   
+
+        this.pet = pet; 
+
+    }   
+
+    public void removePet(){
+        System.out.println("O pet " + pet.getName() + " está limpo.");  
+        this.pet = null;
+    }   
+
+    public void wash(){
+        this.water= 10;
+        this.shampoo -= 2;
+        this.clean = true;  
+        System.out.println("A está limpa");
+    }
+
+}
+
+
+
